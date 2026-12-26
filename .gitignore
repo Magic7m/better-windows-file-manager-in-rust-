@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.build/
+.cache/
+logs/*.log
+src-tauri/target/
+*.sqlite3
+.env
